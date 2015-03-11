@@ -1,5 +1,5 @@
-Variables
-==========
+Control variables
+==================
 
 Control variables are used to control many window properties. You can define `string-var`, `float-var`, `boolean-var` and `int-var` variables. The window variables are configured with `:textvariable` or `:variable` options.
 
@@ -22,6 +22,7 @@ In the following example we use the `:textvariable` to control the text displaye
           (cb-var (string-var))
           (l-var (string-var)))
       (pack f :expand t :fill "both")
+
       (pack (checkbutton :parent f
                          :text "Checkbox"
                          :variable cb-var
@@ -31,9 +32,11 @@ In the following example we use the `:textvariable` to control the text displaye
                                     (setf (var-value l-var)
                                           (format nil "Checkbox is ~a." (var-value cb-var)))))
             :padx 2 :pady 2)
+
       (pack (label :parent f
                    :textvariable l-var)
             :padx 2 :pady 2)
+
       (setf (var-value cb-var) "enabled")
       (setf (var-value l-var) "Checkbox is enabled."))))
 ```
