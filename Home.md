@@ -28,4 +28,4 @@ The `with-tk-root` creates a main window for the GUI called `root`. The next two
 
 The last form creates a button with text "Quit" and defines a function which is called when the button is clicked. The button is placed into `root` using the `pack` geometry manager. Five pixels are put around the button on each side.
 
-After the gui is set up, `with-tk-root` calls the `tk` event loop. When the window is clicked, the `root` window is destroyed, the event loop stops and the `main` function will return.
+After the gui is set up, `with-tk-root` calls the `tk` event loop. When the button is clicked, the `root` window is destroyed, the event loop stops and the `main` function will return.
