@@ -1,5 +1,4 @@
-Scrollbars
-===========
+### Scrollbars
 
 Scrollbars for windows must be manually created and connected to the windows with the `scrollbar-connect` function. In the following example scrollbars are connected with a canvas window.
 
