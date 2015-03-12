@@ -39,7 +39,5 @@ Function implemented for scrollbars:
 * `(scrollbar-connect w s)`: connectes the scrollbar `s` to the window `w`.
 * `(scrollbar-delta s dx dy)`: returns the fractional change for the given thumb change.
 * `(scrollbar-fraction s x y)`: retuns the fraction corresponding to the given point.
-* `(scrollbar-moveto s f)`: moves the scrollbar `s` so that the point at fraction `f` in the managed window is visible
-* `(scrollbar-scroll s num what)`: scrolls the scrollbar for `num` of `what`; `num`is an integer, `what` can be "units" or "pages"
 
 [Tcl/Tk documentation for scrollbar](http://www.tcl.tk/man/tcl8.6/TkCmd/ttk_scrollbar.htm).
