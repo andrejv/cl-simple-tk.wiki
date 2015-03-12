@@ -90,7 +90,7 @@ In the following example we have four radiobuttons in a group defined by the var
     
     (let* ((f (frame :parent root
                      :padding '(5 5 5 5)))
-           (r-var (string-var))
+           (r-var (integer-var))
            (l-var (string-var))
            (l (label :parent f :textvariable l-var)))
       
@@ -105,7 +105,9 @@ In the following example we have four radiobuttons in a group defined by the var
                            :variable r-var
                            :value (cadr rb))
               :padx 2 :pady 2 :fill "x"))
+
       (setf (var-value r-var) 2)
+      (setf (var-value l-var) "Value 2")
       
       (trace-var r-var
                  (lambda (ev)
@@ -113,7 +115,6 @@ In the following example we have four radiobuttons in a group defined by the var
                    (setf (var-value l-var)
                          (format nil "Value ~d" (var-value r-var)))))
 
-      (setf (var-value l-var) "Value 2")
       (pack l :padx 5 :pady 5))))
 ```
 
