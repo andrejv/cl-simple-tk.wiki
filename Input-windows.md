@@ -146,3 +146,5 @@ Example
                     (setf (var-value l-var)
                           (format nil "Decrement: ~a" (var-value s-var))))))))
 ```
+
+[Tcl/Tk documentation for spinbox](http://www.tcl.tk/man/tcl8.6/TkCmd/ttk_spinbox.htm).
