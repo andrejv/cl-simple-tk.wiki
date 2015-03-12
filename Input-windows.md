@@ -1,7 +1,6 @@
 Entries, comboboxes and spinboxes can be used to input text. Comboboxes and spinboxes are special kinds of entries and all functions for entries can also be used on them.
 
-Entry
-======
+### Entry
 
 In the example we set the value of the `entry`, modify cursor position and selection. When `Return` is pressed in the entry, the value is showed in a `label`.
 
@@ -59,8 +58,7 @@ Functions implemented for entries:
 
 [Tcl/Tk documentation for entry](http://www.tcl.tk/man/tcl8.6/TkCmd/ttk_entry.htm).
 
-Combobox
-=========
+### Combobox
 
 Example
 
@@ -97,8 +95,7 @@ Additional functions for combobox:
 
 [Tcl/Tk documentation for combobox](http://www.tcl.tk/man/tcl8.6/TkCmd/ttk_combobox.htm).
 
-Spinbox
-========
+### Spinbox
 
 Example
 
