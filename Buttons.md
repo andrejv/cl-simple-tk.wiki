@@ -1,4 +1,4 @@
-## Button
+### Button
 
 A button can contain text and/or images. The text displayed can be controlled with a `:textvariable`. Buttons have a default command, which can be configured with a `:command` option or with the `bind-command` function.
 
@@ -36,7 +36,7 @@ Function implemented for buttons:
 
 [Tcl/Tk documentation for button](http://www.tcl.tk/man/tcl8.6/TkCmd/ttk_button.htm).
 
-## Checkbutton
+### Checkbutton
 
 A checkbutton has two states which can be controlled with a `:variable`. The state is changed when the button is clicked. In the following example we have a checkbutton and a label which traces the state of the checkbutton.
 
@@ -70,7 +70,7 @@ A checkbutton has two states which can be controlled with a `:variable`. The sta
 ```
 [Tcl/Tk documentation for checkbutton](http://www.tcl.tk/man/tcl8.6/TkCmd/ttk_checkbutton.htm).
 
-## Radiobutton
+### Radiobutton
 
 Radiobuttons usually come in groups. The group is specified with a shared `:variable` which is used to control the radiobuttons in the group. The variable will have the `:value` of the currently selected radiobutton as its value.
 
