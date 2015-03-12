@@ -42,4 +42,4 @@ Function implemented for scrollbars:
 * `(scrollbar-moveto s f)`: moves the scrollbar `s` so that the point at fraction `f` in the managed window is visible
 * `(scrollbar-scroll s num what)`: scrolls the scrollbar for `num` of `what`; `num`is an integer, `what` can be "units" or "pages"
 
-[Tcl/Tk documentation for scrollbar](http://www.tcl.tk/man/tcl8.6/TkCmd/ttk_scrollbar.htm)
+[Tcl/Tk documentation for scrollbar](http://www.tcl.tk/man/tcl8.6/TkCmd/ttk_scrollbar.htm).
