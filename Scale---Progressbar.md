@@ -45,6 +45,6 @@ In the example all progressbars and scales are controlled with a single variable
       (setf (var-value var) 25))))
 ```
 
-[Tcl/Tk documentation for progressbar](http://www.tcl.tk/man/tcl8.6/TkCmd/ttk_progressbar.htm)
+[Tcl/Tk documentation for progressbar](http://www.tcl.tk/man/tcl8.6/TkCmd/ttk_progressbar.htm).
 
-[Tcl/Tk documentation for scale](http://www.tcl.tk/man/tcl8.6/TkCmd/ttk_scale.htm)
+[Tcl/Tk documentation for scale](http://www.tcl.tk/man/tcl8.6/TkCmd/ttk_scale.htm).
