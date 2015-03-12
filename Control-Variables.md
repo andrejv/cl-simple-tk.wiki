@@ -1,6 +1,3 @@
-Control variables
-==================
-
 Control variables are used to control many window properties. You can define `string-var`, `float-var`, `boolean-var` and `int-var` variables. The window variables are configured with `:textvariable` or `:variable` options.
 
 `:textvariable` is used to control the text displayed in the window and `:variable` is used to control the state of the window.
