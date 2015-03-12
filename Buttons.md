@@ -30,6 +30,10 @@ In the next example we have a button which counts the number of clicks.
                         (setf (var-value s-var)
                               (format nil "Clicks: ~a" (incf counter))))))))
 ```
+
+Function implemented for buttons
+* `(button-invoke b)`: triggers a button press event
+
 [Tcl/Tk documentation for button](http://www.tcl.tk/man/tcl8.6/TkCmd/ttk_button.htm).
 
 ## Checkbutton
