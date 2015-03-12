@@ -1,5 +1,4 @@
-About cl-simple-tk
-===================
+### About cl-simple-tk
 
 `cl-simple-tk` is a `cffi` based interface between `tcl/tk` and `lisp`. `cl-simple-tk` communicates with `tcl/tk` through its library interface. After the initial setup of the gui the control goes to `tcl/tk` which communicates back with `lisp` through callbacks.
 
