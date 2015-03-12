@@ -1,6 +1,3 @@
-Menus
-======
-
 Functions implemented for menus:
 * `(menu-add-command m label fun)`
 * `(menu-add-radio m label variable value)`
