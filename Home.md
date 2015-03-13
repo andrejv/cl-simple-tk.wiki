@@ -26,7 +26,7 @@ In the first example we show a window with a quit button.
                     :text "Quit"
                     :command (lambda ()
                                (window-destroy root)))
-            :padx 5 :pady 5 :expand t))))
+            :expand t))))
 ```
 
 [[img/example1.png|align=center|alt=First example]]
