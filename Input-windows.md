@@ -4,6 +4,9 @@ Entries, comboboxes and spinboxes can be used to input text. Comboboxes and spin
 
 In the example we set the value of the `entry`, modify cursor position and selection. When `Return` is pressed in the entry, the value is showed in a `label`.
 
+[[img/entry.png|align=centre|alt=Entry]]
+
+
 ```lisp
 (defpackage :tk-user
   (:use :cl :tk)
