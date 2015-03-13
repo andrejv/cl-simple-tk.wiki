@@ -33,6 +33,8 @@ In the first example we show a window with a quit button.
 
 The `with-tk-root` creates a main window for the GUI called `root`. The next two forms set the title of the window and its geometry. The size of the window is 300x100 pixels and the top left corner is at the 100x200 pixel on the screen.
 
-The last form creates a button with text "Quit" and defines a function which is called when the button is clicked. The button is placed into `root` using the `pack` geometry manager. Five pixels are put around the button on each side.
+Next we create a `frame`, which will contain the button. It is important to put all windows inside a `frame` and then display the `frame` so that is fills the entire `root` window. This way we get the usual theme colors for the `root` window.
+
+Finally we create a `button` with text "Quit" and define a function which is called when the button is clicked with the `:command` option. The button is displayed in the frame with the `pack` geometry manager. 
 
 After the gui is set up, `with-tk-root` calls the `tk` event loop. When the button is clicked, the `root` window is destroyed, the event loop stops and the `main` function will return.
