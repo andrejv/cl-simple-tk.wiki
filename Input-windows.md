@@ -101,6 +101,8 @@ Additional functions for combobox:
 
 Example
 
+[[img/spinbox.png|align=center|alt=Spinbox]]
+
 ```lisp
 (defpackage :tk-user
   (:use :cl :tk)
