@@ -1,5 +1,7 @@
 Example:
 
+[[img/listbox.png|align=center|alt=Listbox]]
+
 ```lisp
 (defpackage :tk-user
   (:use :cl :tk)
