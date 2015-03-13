@@ -31,6 +31,8 @@ Functions for the place manager:
 
 Example for the grid manager:
 
+[[img/grid.png|align=center|alt=Grid manager]]
+
 ```lisp
 (defpackage :tk-user
   (:use :cl :tk)
