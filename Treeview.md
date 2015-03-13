@@ -1,5 +1,7 @@
 Example:
 
+[[img/treeview.png|align=center|alt=Treeview]]
+
 ```lisp
 (defpackage :tk-user
   (:use :cl :tk)
