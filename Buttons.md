@@ -4,6 +4,8 @@ A button can contain text and/or images. The text displayed can be controlled wi
 
 In the next example we have a button which counts the number of clicks.
 
+[[img/button.png|align=center|alg=Button]]
+
 ```lisp
 (defpackage :tk-user
   (:use :cl :tk)
@@ -40,6 +42,8 @@ Function implemented for buttons:
 
 A checkbutton has two states which can be controlled with a `:variable`. The state is changed when the button is clicked. In the following example we have a checkbutton and a label which traces the state of the checkbutton.
 
+[[img/checkbutton.png|align=center|alt=Checkbutton]]
+
 ```lisp
 (defpackage :tk-user
   (:use :cl :tk)
@@ -75,6 +79,8 @@ A checkbutton has two states which can be controlled with a `:variable`. The sta
 Radiobuttons usually come in groups. The group is specified with a shared `:variable` which is used to control the radiobuttons in the group. The variable will have the `:value` of the currently selected radiobutton as its value.
 
 In the following example we have four radiobuttons in a group defined by the variable `r-var`. We use the `trace-var` function to specify a function which is called whenever `r-var` changes. The value of `r-var` is traced in a label.
+
+[[img/radio.png|align=center|alt=Radiobuttons]]
 
 ```lisp
 (defpackage :tk-user
