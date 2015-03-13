@@ -1,5 +1,9 @@
 Children windows are positioned into parent with geometry managers. There are three geometry managers, `grid`, `pack` and `place`. `pack` is a very simple geometry manager, for most situations you want to use the `grig` manager. You can only use one manager for each parent window.
 
+#### Grid manager
+
+Windows are placed in a _n_ x _m_ grid. The position in the grid is selected with the `:column` and `:row` options. Windows can span across multiple rows/columns using the `:rowspan`/`columnspan` options. Inside the cell, the window is positioned with the `:sticky` option (can be any combination of "n","s","w","e").
+
 Functions for the grid manager:
 * `(grid wlist &rest options)`
 * `(grid-configure w &rest options)`
@@ -11,6 +15,10 @@ Functions for the grid manager:
 
 [Tcl/Tk documentation for grid](http://www.tcl.tk/man/tcl8.6/TkCmd/grid.htm).
 
+#### Pack manager
+
+Windows are placed into the master with the `:side` option (can be "left", "right", "top" (default) or "bottom"). The placement can be configure with the `:anchor` ("n", "w", "e", "s" or "center"), `:expand` (t or nil) and `:fill` ("x", "y" or "both") options.
+
 Functions for the pack manager:
 * `(pack wlist &rest options)`
 * `(pack-configure w &rest options)`
@@ -19,6 +27,10 @@ Functions for the pack manager:
 * `(pack-slaves w)`
 
 [Tcl/Tk documentation for pack](http://www.tcl.tk/man/tcl8.6/TkCmd/pack.htm).
+
+#### Place manager
+
+Children are placed into the parent according to `:x` and `:y` options.
 
 Functions for the place manager:
 * `(place wlist &rest options)`
@@ -29,7 +41,7 @@ Functions for the place manager:
 
 [Tcl/Tk documentation for place](http://www.tcl.tk/man/tcl8.6/TkCmd/place.htm)
 
-Example for the grid manager:
+#### Example for the grid manager
 
 [[img/grid.png|align=center|alt=Grid manager]]
 
