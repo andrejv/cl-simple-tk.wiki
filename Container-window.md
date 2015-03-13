@@ -2,6 +2,8 @@
 
 Exaple:
 
+[[img/containers.png|align=right|alt=Containers]]
+
 ```lisp
 (defpackage :tk-user
   (:use :cl :tk)
