@@ -62,6 +62,8 @@ Functions implemented for entries:
 
 Example
 
+[[img/combobox.png|align=center|alt=Combobox]]
+
 ```lisp
 (defpackage :tk-user
   (:use :cl :tk)

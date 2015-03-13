@@ -23,6 +23,8 @@ In the first example we show a window with a quit button.
           :padx 5 :pady 5)))
 ```
 
+[[img/example1.png|align=center|alt=First example]]
+
 The `with-tk-root` creates a main window for the GUI called `root`. The next two forms set the title of the window and its geometry. The size of the window is 300x100 pixels and the top left corner is at the 100x200 pixel on the screen.
 
 The last form creates a button with text "Quit" and defines a function which is called when the button is clicked. The button is placed into `root` using the `pack` geometry manager. Five pixels are put around the button on each side.

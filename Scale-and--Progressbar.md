@@ -9,6 +9,8 @@ A scale can be used to control a double variable from the value configured with 
 
 In the example all progressbars and scales are controlled with a single variable.
 
+[[img/scale_progress.png|align=center|alt=Scale and Progressbar]]
+
 ```lisp
 (defpackage :tk-user
   (:use :cl :tk)
