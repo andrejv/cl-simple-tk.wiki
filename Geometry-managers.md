@@ -2,7 +2,7 @@ Children windows are positioned into parent with geometry managers. There are th
 
 #### Grid manager
 
-Windows are placed in a _n_ x _m_ grid. The position in the grid is selected with the `:column` and `:row` options. Windows can span across multiple rows/columns using the `:rowspan`/`columnspan` options. Inside the cell, the window is positioned with the `:sticky` option (can be any combination of "n","s","w","e").
+Windows are placed in a _n_ x _m_ grid. The position in the grid is selected with the `:column` and `:row` options. Windows can span across multiple rows/columns using the `:rowspan`/`:columnspan` options. Inside the cell, the window is positioned with the `:sticky` option (can be any combination of "n","s","w","e").
 
 Functions for the grid manager:
 * `(grid wlist &rest options)`
@@ -17,7 +17,7 @@ Functions for the grid manager:
 
 #### Pack manager
 
-Windows are placed into the master with the `:side` option (can be "left", "right", "top" (default) or "bottom"). The placement can be configure with the `:anchor` ("n", "w", "e", "s" or "center"), `:expand` (t or nil) and `:fill` ("x", "y" or "both") options.
+Windows are placed into the master with the `:side` option (can be "left", "right", "top" (default) or "bottom"). The placement can be configure with the `:anchor` ("n", "w", "e", "s" or "center"), `:expand` (`t` or `nil`) and `:fill` ("x", "y" or "both") options.
 
 Functions for the pack manager:
 * `(pack wlist &rest options)`
