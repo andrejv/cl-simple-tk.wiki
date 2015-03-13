@@ -7,6 +7,11 @@ Functions implemented for listboxes:
 * `(listbox-see lbox ind)`
 * `(listbox-scan-mark lbox x y)`
 * `(listobx-scan-dragto lbox x y &optional gain)`
+* `(listbox-selection-anchor lbox ind)`
+* `(listbox-selection-clear lbox start &optional end)`
+* `(listbox-selection-includes lbox ind)`
+* `(listbox-selection-set lbox start &optional end)`
+* `(listbox-size lbox)`
 * `(listbox-xview lbox)`
 * `(listbox-xview-moveto lbox frac)`
 * `(listbox-xview-scroll lbox number what)`
