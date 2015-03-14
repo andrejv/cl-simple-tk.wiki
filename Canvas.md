@@ -1,6 +1,6 @@
 Canvas is a powerful widget for 2D creating graphics.
 
-### Functions for creating items:
+##### Functions for creating items:
 * `(canvas-create-arc canvas coords &rest options)`
 * `(canvas-create-bitmap canvas coords &rest options)`
 * `(canvas-create-image canvas coords &rest options)`
@@ -13,7 +13,8 @@ Canvas is a powerful widget for 2D creating graphics.
 
 Coordinates are given as a list `(x1 y1 x2 y2 ... xn yn)`. The functions return an `id` which can be used to control the items.
 
-Tags can be added to items so that they can be controlled as a group. Items have a unique id and can have many tags. Functions for adding tags (`tid` can be an item _id_ or a _tag_):
+##### Functions for adding tags
+Tags can be added to items so that they can be controlled as a group. Items have a unique id and can have many tags (`tid` can be an item _id_ or a _tag_). 
 * `(canvas-addtag-above canvas newtag tid)`
 * `(canvas-addtag-all canvas newtag)`
 * `(canvas-addtag-below canvas newtag)`
@@ -22,7 +23,8 @@ Tags can be added to items so that they can be controlled as a group. Items have
 * `(canvas-addtag-overlapping canvas newtag x1 y1 x2 y2)`
 * `(canvas-addtag-withtag canvas newtag tid)`
 
-Functions for searching items (return a list of item ids):
+##### Functions for searching items
+The functions return a list of item ids
 * `(canvas-find-above canvas tid)`
 * `(canvas-find-all canvas)`
 * `(canvas-find-below canvas tid)`
@@ -31,7 +33,7 @@ Functions for searching items (return a list of item ids):
 * `(canvas-find-overlapping canvas x1 y1 x2 y2)`
 * `(canvas-find-withtag canvas tag)`
 
-Functions for working with items:
+##### Functions for working with items
 * `(canvas-bbox canvas tid)`
 * `(canvas-bind canvas tid ev fun)` calls `fun` when on event `ev` on items with tag `tid`
 * `(canvas-cget canvas tid opt)` returns the value of the option `opt`
@@ -42,7 +44,7 @@ Functions for working with items:
 * `(canvas-imove canvas tid i x y)` moves _i_-th coordinate of item `tid` to _(x,y)_
 * `(canvas-type canvas id)` returns the type of the item `id`
 
-Functions for working with windows in the canvas:
+##### Functions for working with windows in the canvas
 * `(canvas-dchars canvas tid from &optional last)`
 * `(canvas-focus canvas tid)` returns the item with focus (is `setf`-iable)
 * `(canvas-icursor canvas tid ind)`
@@ -56,7 +58,7 @@ Functions for working with windows in the canvas:
 * `(canvas-select-from canvas tid ind)`
 * `(canvas-select-to canvas tid ind)`
 
-Functions for scrolling:
+##### Functions for scrolling
 * `(canvas-canvasx canvas x)` returns the canvas _x_-coordinate for the window coordinate `x`
 * `(canvas-canvasy canvas y)` returns the canvas _y_-coordinate for the window coordinate `y`
 * `(canvas-scan-mark canvas x y)` sets the scrolling mark (used in `canvas-scan-dragto`)
@@ -68,7 +70,6 @@ Functions for scrolling:
 * `(canvas-yview canvas)` returns the _yview_ (is `setf`-iable)
 * `(canvas-yview-moveto canvas frac)`
 * `(canvas-yview-scroll canvas number what)` scrolls the yview for `num` of `what` (can be "units" or "pages")
-
 
 ### Example
 
@@ -138,3 +139,5 @@ In the example we show how to create canvas items, bind events in the canvas and
                     (declare (ignore ev))
                     (setf mouse-down nil))))))
 ```
+
+[Tcl/Tk documentation for canvas](http://www.tcl.tk/man/tcl8.6/TkCmd/canvas.htm).
