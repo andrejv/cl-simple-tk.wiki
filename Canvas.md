@@ -72,6 +72,8 @@ Functions for scrolling:
 
 ### Example
 
+In the example we show how to create canvas items, bind events in the canvas and work with scrollbars.
+
 [[img/canvas.png|align=center|alt=Canvas]]
 
 ```lisp
