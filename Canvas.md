@@ -1,6 +1,6 @@
 Canvas is a powerful widget for 2D creating graphics.
 
-##### Functions for creating items:
+##### Functions for creating items
 * `(canvas-create-arc canvas coords &rest options)`
 * `(canvas-create-bitmap canvas coords &rest options)`
 * `(canvas-create-image canvas coords &rest options)`
