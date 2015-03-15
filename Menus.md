@@ -1,9 +1,20 @@
 Functions implemented for menus:
-* `(menu-add-command m label fun)`
-* `(menu-add-radio m label variable value)`
-* `(menu-add-checkbutton m label variable value)`
-* `(menu-add-cascade m label submenu)`
+* `(menu-add-command m label fun &rest options)`
+* `(menu-add-radio m label variable value &rest options)`
+* `(menu-add-checkbutton m label variable value &rest options)`
+* `(menu-add-cascade m label submenu &rest options)`
 * `(menu-add-separator m)`
+* `(menu-activate m ind)`
+* `(menu-delete m start &optional ent)`
+* `(menu-entrycget m ind opt)`
+* `(menu-entryconfigure m ind &rest options)`
+* `(menu-index m ind)`
+* `(menu-insert-command m ind label fun &rest options)`
+* `(menu-insert-radio m ind label variable value &rest options)`
+* `(menu-insert-checkbutton m ind label variable value &rest options)`
+* `(menu-insert-cascade m ind label submenu &rest options)`
+* `(menu-insert-separator m ind)`
+* `(menu-invoke m ind)`
 * `(menu-popup m x y)`
 
 To disable tearoff effect set the `:tearoff` option to `nil` when creating the menu. To add the menu to a window (`toplevel` or `menubutton`) use the `window-configure` function with the `:menu` option.
