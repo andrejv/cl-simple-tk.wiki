@@ -1,3 +1,44 @@
+A `treeview` is used to display data in a tree. Each item in the tree can have additional data shown in separate columns. The columns are specified using the `:columns` configuration option. The tree is in the column names "#0". How the tree and data are displayed is specified using the `:show` configuration option (a list which can contain "tree" and/or "headings").
+
+Each `treeview` has the root item which has the id "" and is not displayed. All items in the treeview are children of other items. Toplevel items are children of the root item "".
+
+Functions implemented for treeview:
+* `(treeview-bbox tw item &optional column)`
+* `(treeview-children tw item)`
+* `(treeview-column-id tw col)`
+* `(treeview-column-width tw col)`, is `setf`-iable
+* `(treeview-column-stretch tw col)`, is `setf`-iable
+* `(treeview-column-minwidth tw col)`, is `setf`-iable
+* `(treeview-column-anchor tw col)`, is `setf`-iable
+* `(treeview-heading-command tw heading fun)`, when `heading` is clicked, call `fun`
+* `(treeview-delete tw items)`
+* `(treeview-detach tw items)`
+* `(treeview-exists tw item)`
+* `(treeview-focus tw)`, is `setf`-iable, used to focus items
+* `(treeview-heading-text tw col)`, is `setf`-iable
+* `(treeview-heading-image tw col)`, is `setf`-iable
+* `(treeview-heading-anchor tw col)`, is `setf`-fiable
+* `(treeview-insert tw parent index &key id text image values open tags)`, returns the id of the new item
+* `(treeview-item-id tw item)`
+* `(treeview-item-text tw item)`, is `setf`-ifable
+* `(treeview-item-values tw item)`, is `setf`-ifable
+* `(treeview-move tw item parent index)`
+* `(treeview-next tw item)`
+* `(treeview-parent tw item)`
+* `(treeview-prev tw item)`
+* `(treeview-get tw item col)`
+* `(treeview-set tw item col &optional val)`
+* `(treeview-selection tw)`
+* `(treeview-selection-set tw indxs)`
+* `(treeview-selection-add tw idxs)`
+* `(treeview-selection-remove tw idxs)`
+* `(treeview-selection-toggle tw idxs)`
+
+Treeview events:
+* `<<TrewviewSelect>>`
+* `<<TreeviewOpen>>`
+* `<<TreeviewClose>>`
+
 Example:
 
 [[img/treeview.png|align=center|alt=Treeview]]
