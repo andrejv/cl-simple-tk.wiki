@@ -50,4 +50,7 @@ Functions implemented for listboxes:
 * `(listbox-yview-moveto lbox frac)`
 * `(listbox-yview-scroll lbox number what)`
 
+Events:
+* `<<ListboxSelect>>`
+
 [Tcl/Tk documentation for listbox](http://www.tcl.tk/man/tcl8.6/TkCmd/listbox.htm).
