@@ -4,6 +4,8 @@ Control variables are used to control many window properties. You can define `st
 
 In the following example we use the `:textvariable` to control the text displayed in a label and `:variable` to control the state of a checkbox. The on/off value of the `:variable` is set by the `:onvalue` and `:offvalue` option, which default to "1" and "0". A `boolean-var` could also be used as a `:variable` option for the checkbox.
 
+The variables can be traced with `(trace-var var fun)`. This will call the function `fun` whenever `var` is changed.
+
 ```lisp
 (defpackage :tk-user
   (:use :cl :tk)
