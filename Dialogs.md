@@ -22,6 +22,7 @@ A `message-box` function displays an info dialog. It returns the button clicked 
 
 * filetypes are specified as `'(("Text files" "*.txt") ("All files" "*.*"))`
 * `initialdir` and `initialfile` should be strings
+* if no file is selected (the dialog is canceled), and empty string is returned
 
 [Tcl/Tk documentation for get-open-file](http://www.tcl.tk/man/tcl8.6/TkCmd/getOpenFile.htm).
 
